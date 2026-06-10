@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "_id": "3a6e0d96dd33f1c1276f2619",
+      "name": "Admin",
+      "email": "admin@crm.com",
+      "password": "$2b$10$FvcnoOWGBwB4EWAIEKZ.dehYPpKG3t4LwdQnOaIdoJ9mxotDNK4gm",
+      "role": "admin",
+      "createdAt": "2026-06-09T07:38:55.286Z"
+    }
+  ],
+  "leads": []
+}
